@@ -12,7 +12,26 @@ Precisamos de um editor para executar esse tutoria com êxito, podemos usar o Bl
 
 ### Passo 2 - Criação de arquivo HTML
 
-Em seu editor de texto escolhido, crie um arquivo novo e dê o nome de `index.html`, observe que este arquivo deve nescessáriamente ter a extensão `.html`. Agora você está pronto para escrever seu código HTML
+Em seu editor de texto escolhido, crie um arquivo novo e dê o nome de `index.html`, observe que este arquivo deve necessariamente ter a extensão `.html`. Agora você está pronto para escrever seu código HTML
+
+### Passo 3 - Código HTML básico
+
+No arquivo index.html criado escreva o código HTML básico:
+
+     <!DOCTYPE html>
+     <html>
+     <head>
+     <title>Page Title</title>
+     </head>
+     <body>
+
+     <h1>This is a Heading</h1>
+     <p>This is a paragraph.</p>
+
+     </body>
+     </html>
+
+
 
 
 
