@@ -43,10 +43,20 @@ No arquivo index.html criado escreva o código HTML básico:
      `<p id="data2"></p>`
 * Também incluímos um link para o arquivo `data.js` com o código: `<script src="data.js"></script>`
 * Ao clicar no botão ele chama a função `dataJS()`
-* por fim temos um parágrafo com a identificação data2 `<p id="data2"></p>`
+* por fim temos um parágrafo com a identificação `data2` `<p id="data2"></p>`
 
 
-Passo 4 - 
+### Passo 4 - Arquivo JavaScript
+
+Crie um arquivo e salve como `data.js`, insira o seguinte código JavaScript:
+
+     function dataJS() {
+         document.getElementById('data2').innerHTML = Date();
+     }
+
+
+
+
 
 
 
