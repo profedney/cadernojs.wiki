@@ -1,6 +1,6 @@
 # Caderno JS
 
-## 1 Tutorial - como exibir data em documento html
+## 1 - Tutorial - como exibir data em documento html
 
 ### Introdução:
 
