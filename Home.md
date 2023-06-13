@@ -21,12 +21,12 @@ No arquivo index.html criado escreva o código HTML básico:
      <!DOCTYPE html>
      <html>
      <head>
-     <title>Page Title</title>
+     <title>Pagina HMTL e JS</title>
      </head>
      <body>
 
-     <h1>This is a Heading</h1>
-     <p>This is a paragraph.</p>
+     <h1>Página HMTL JS</h1>
+     <p>Bora criar um botão</p>
 
      </body>
      </html>
