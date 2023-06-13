@@ -4,7 +4,7 @@
 
 ### Introdução:
 
-Nesse tutorial iremos aprender como criar uma pagina WEB HMTL básica com um botão, ao clicar nesse botão a pagina, chama uma função JavaScript e  exibe a data e hora atuais.
+Neste tutorial iremos aprender como criar uma pagina WEB HMTL básica com um botão, ao clicar nesse botão a pagina, chama uma função JavaScript e  exibe a data e hora atuais.
 
 ### Passo 1 - Preparação
 
@@ -36,7 +36,7 @@ No arquivo index.html criado escreva o código HTML básico:
      </html>
 
 
-* Nesse código HTML a tag `<title>Pagina HMTL e JS</title>` define o título da Pagina, 
+* Neste código HTML a tag `<title>Pagina HMTL e JS</title>` define o título da Pagina, 
 * Depois temos a tag `<boby>` onde temos o corpo do documento
 * A Seguir a tag `<h1>Página HMTL JS</h1>` Exibe o cabeçário da pagina para o usuário
 * criamos o botão html com ocódigo: `<button type="button" onclick="dataJS()">exibe data e hora</button>`
@@ -53,6 +53,12 @@ Crie um arquivo e salve como `data.js`, insira o seguinte código JavaScript:
      function dataJS() {
          document.getElementById('data2').innerHTML = Date();
      }
+
+* Este código exibe a função `dataJS()`
+* Em seguida obtemos o elemento HTML usando `document.getElementById('data2').innerHTML`
+* Que é atualizado pelo objeto `Date()`
+
+
 
 
 
