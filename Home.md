@@ -60,7 +60,7 @@ Crie um arquivo e salve como `data.js`, insira o seguinte código JavaScript:
 
 ### Passo 5 - Colocando para Funcionar
 
-Abra em seu navegar o arquivo `index.html` e clique no botão, sua pagina HTML deverá exibir a data e hora atuais.
+Abra em seu navegador web o arquivo `index.html` e clique no botão, sua pagina HTML deverá exibir a data e hora atuais.
 
 
 
