@@ -41,7 +41,9 @@ No arquivo index.html criado escreva o código HTML básico:
 * A Seguir a tag `<h1>Página HMTL JS</h1>` Exibe o cabeçário da pagina para o usuário
 * criamos o botão html com ocódigo: `<button type="button" onclick="dataJS()">exibe data e hora</button>`
      `<p id="data2"></p>`
-* Também incluimos um link para o arquivo `data.js` com o código: <script src="data.js"></script>
+* Também incluímos um link para o arquivo `data.js` com o código: `<script src="data.js"></script>`
+* Ao clicar no botão ele chama a função `dataJS()`
+* por fim temos um parágrafo com a identificação data2 `<p id="data2"></p>`
 
 
 Passo 4 - 
