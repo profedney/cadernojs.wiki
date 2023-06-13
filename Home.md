@@ -2,5 +2,19 @@
 
 ## 1 Tutorial - como exibir data em documento html
 
-* passo 1: Primeiro precisamos criar um documento HTML
+### Introdução:
+
+Nesse tutorial iremos aprender como criar uma pagina WEB HMTL básica com um botão, ao clicar nesse botão a pagina, chama uma função JavaScript e  exibe a data e hora atuais.
+
+### Passo 1 - Preparação
+
+Precisamos de um editor para executar esse tutoria com êxito, podemos usar o Bloco de notas do Windows, o TextEdit no Mac, o Gedit no Linux ou ainda instalar um editor HTML e JS especializado, como por exemplo o VS-Code(recomendado). Um navegador WEB para exibir nossa pagina WEB, como por exemplo FireFox ou Chrome.
+
+### Passo 2 - Criação de arquivo HTML
+
+Em seu editor de texto escolhido, crie um arquivo novo e dê o nome de `index.html`, observe que este arquivo deve nescessáriamente ter a extensão `.html`. Agora você está pronto para escrever seu código HTML
+
+
+
+
 
