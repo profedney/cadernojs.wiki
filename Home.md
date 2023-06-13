@@ -62,6 +62,28 @@ Crie um arquivo e salve como `data.js`, insira o seguinte código JavaScript:
 
 Abra em seu navegador web o arquivo `index.html` e clique no botão, sua pagina HTML deverá exibir a data e hora atuais.
 
+Passo 6 - Ajuste para língua portuguesa
+
+Código HTML final com ajuste de língua e outras metatags
+
+     <!DOCTYPE html>
+     <html lang="en">
+     <head>
+         <meta charset="UTF-8">
+         <meta http-equiv="X-UA-Compatible" content="IE=edge">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Página HMTL JS</title>
+     </head>
+     <body>
+         <h1>Página HMTL JS</h1>
+
+     <button type="button" onclick="dataJS()">exibe data e hora</button>
+     <p id="data2"></p>
+
+     <script src="data.js"></script>
+     </body>
+     </html>
+
 
 
 
