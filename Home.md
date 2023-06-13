@@ -39,6 +39,8 @@ No arquivo index.html criado escreva o código HTML básico:
 * Nesse código HTML a tag `<title>Pagina HMTL e JS</title>` define o título da Pagina, 
 * Depois temos a tag `<boby>` onde temos o corpo do documento
 * A Seguir a tag `<h1>Página HMTL JS</h1>` Exibe o cabeçário da pagina para o usuário
+* criamos o botão html com ocódigo: `<button type="button" onclick="dataJS()">exibe data e hora</button>`
+     `<p id="data2"></p>`
 
 
 Passo 4 - 
