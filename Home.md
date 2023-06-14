@@ -96,6 +96,40 @@ Neste tutorial iremos aprender a mudar uma imagem usando JavaScript, criando uma
 
 ### Passo 1 - Criação arquivo HTML
 
+Em seu editor crie um arquivo novo com o nome `index.html`  e  coloque o codigo a seguir dentro e salve o arquivo:
+
+     <!DOCTYPE html>
+     <html lang="pt-br">
+     <head>
+         <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <link rel="stylesheet" href="style.css">
+         <title>Acendendo Led</title>
+     </head>
+     <body>
+         <h1>Acendendo um led com JavaSript</h1>
+
+         <h2>O que o JavaScript pode fazer?</h2>
+
+     <p>JavaScript pode mudar um atributo HTML.</p>
+
+     <p>Nesse caso JavaScript muda o valor de src (source) atributo de uma imagem.</p>
+
+     <button onclick="mudaGRE()">Led Verde</button>
+
+     <img id="myImage" src="led_gre.png">
+
+     <button onclick="mudaRED()">Led Vermelho</button>
+
+    <!--Uma maneira mais eelgante de criar a função JavaScript é criar uma unica função passando como paramentro a imagem a ser trocada como a seguir-->
+
+     <button onclick="mudaIMG('led_red.png')">outro Led Vermelho</button>
+
+
+     <script src="script.js"></script>
+
+
+
 
 
 
