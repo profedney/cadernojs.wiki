@@ -121,7 +121,7 @@ Em seu editor crie um arquivo novo com o nome `index.html`  e  coloque o codigo 
 
      <button onclick="mudaRED()">Led Vermelho</button>
 
-    <!--Uma maneira mais eelgante de criar a função JavaScript é criar uma unica função passando como paramentro a imagem a ser trocada como a seguir-->
+    <!--Uma maneira mais elgante de criar a função JavaScript é criar uma unica função passando como paramentro a imagem a ser trocada como a seguir-->
 
      <button onclick="mudaIMG('led_red.png')">outro Led Vermelho</button>
 
@@ -130,6 +130,8 @@ Em seu editor crie um arquivo novo com o nome `index.html`  e  coloque o codigo 
 
 
 
+* Observe que temos a linha: `<link rel="stylesheet" href="style.css">` dentro da tag `<head>` que ira fazer o link com o arquivo CSS
+* E temos a linha: `<script src="script.js"></script>`  que faz o link com o arquivo JavaScript
 
 
 
