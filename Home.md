@@ -125,6 +125,22 @@ Em seu editor crie um arquivo novo com o nome `index.html`  e  coloque o codigo 
 * Observe que temos a linha: `<link rel="stylesheet" href="style.css">` dentro da tag `<head>` que ira fazer o link com o arquivo CSS
 * E temos a linha: `<script src="script.js"></script>`  que faz o link com o arquivo JavaScript
 
+### Passo 2 - Arquivo JS
+
+crie um arquivo `script.js` e coloque o código JS abaixo dentro:
+
+     function mudaRED(){
+         document.getElementById('myImage').src='led_red.png'
+     }
+
+     function mudaGRE(){
+         document.getElementById('myImage').src='led_gre.png'
+     }
+
+     function mudaIMG(img){
+         document.getElementById('myImage').src=img;
+     }
+
 
 
 
