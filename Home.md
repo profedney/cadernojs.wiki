@@ -87,6 +87,10 @@ Código HTML final com ajuste de língua e outras metatags
 
 Arquivos html e JS: https://github.com/profedney/cadernojs/tree/main/jstest
 
+## 2 - Tutorial - Como mudar uma imagem html usando JavaScrip
+
+
+
 
 
 
