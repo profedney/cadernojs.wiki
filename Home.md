@@ -142,6 +142,8 @@ crie um arquivo `script.js` e coloque o código JS abaixo dentro:
      }
 
 
+* A Função `mudaRED()` é encarregada de mudar a imagem para LED Vermelho, e a função `mudaGRE()` tem funcionamento semelhante
+* A função `mudaIMG()` é  uma maneira melhor de mudar a imagem, pois uma única função é usada, ao chamar a função passamos como parâmetro que no caso é o nome da imagem.
 
 
 
